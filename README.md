@@ -38,7 +38,6 @@ myopia-prediction-ml/
 ├── notebooks/
 │ └── myopia_prediction.ipynb # Main analysis notebook
 │
-│
 └── README.md # This file
 ```
 
